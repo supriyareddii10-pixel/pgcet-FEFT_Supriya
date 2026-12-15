@@ -1,0 +1,6 @@
+t= (45, 80, 62, 90, 71)
+def lh():
+    return min(t), max(t)
+l,h= lh()
+print(l,h)
+

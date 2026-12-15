@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            background-color: light Peach;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h2 {
+            color: Light Peach;
+        }
+
+        form {
+            background-color: white;
+            width: 400px;
+            margin: auto;
+            padding: 20px;
+            border: 2px solid black;
+            border-radius: 10px;
+            text-align: left;
+        }
+
+        input, textarea {
+            margin-bottom: 15px;
+            padding: 5px;
+            width: 95%;
+        }
+
+        input[type="file"] {
+            width: 95%;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            width: auto;
+            padding: 8px 20px;
+            background-color: lightgreen;
+            border: 1px solid black;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form>
+
+        <label>Student Ref ID:</label><br>
+        <input type="number" name="refid"><br>
+
+        <label>Student Password:</label><br>
+        <input type="password" name="password"><br>
+
+        <label>Student Name:</label><br>
+        <input type="text" name="name"><br>
+
+        <label>Student Phone Number:</label><br>
+        <input type="tel" name="phone"><br>
+
+        <label>Student Department:</label><br>
+        <input type="text" name="department"><br>
+
+        <label>Student Subject:</label><br>
+        <input type="text" name="subject"><br>
+
+        <label>Student Address:</label><br>
+        <textarea name="address" rows="4"></textarea><br>
+
+        <label>Student Resume:</label><br>
+        <input type="file" name="resume"><br>
+
+        <label>Student Feedback:</label><br>
+        <textarea name="feedback" rows="4"></textarea><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>

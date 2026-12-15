@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button{
+            background-color:cornsilk
+        }
+    </style>
+</head>
+<body>
+    <h1>Java Script</h1>
+    <button onclick="alert('Hello Im JS')">inline JS Click Me</button>
+    <button>Internal Js</button>
+    <script>
+        const a = Number(prompt("Enter first number"));
+        const b = Number(prompt("Enter second number"));
+        console.log("Sum of :"+(a+b));
+
+        document.write(a==b);
+        if(a==b){
+            document.write("True"); 
+        }else{
+            document.write("False");
+               }
+               for(let i=0;i<10;i++){
+                document.write(i+"<br>");
+               }
+
+               let c =0;
+               while(c<10){
+                document.write(c+"<br>");
+                c++;
+               }
+
+               let d = 0;
+               do{
+                document.write(d+"<br>");
+                d++;
+               }while(d<10);
+
+
+                           
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume - Supriya Reddy</title>
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 12px; color: #000; margin: 0; padding: 24px 40px; background: #fff; }
+  h1 { text-align: center; font-size: 18px; margin: 0; }
+  .dash { text-align: center; margin-bottom: 14px; }
+  .info p { margin: 6px 0 6px 8px; }
+  h2 { font-size: 14px; margin: 14px 0 6px; }
+  hr { border: 0; border-top: 1px solid #999; margin: 10px 0; }
+  ul { margin: 4px 0; padding-left: 24px; }
+  li { margin: 3px 0; }
+  p.text { margin: 4px 0 4px 8px; }
+  .footer { display: flex; justify-content: space-between; margin: 20px 8px 0; }
+  @media print { body { padding: 0; } }
+</style>
+</head>
+<body>
+
+<h1>RESUME</h1>
+<div class="dash">--------------------</div>
+
+<div class="info">
+  <p><b>Name:</b> Supriya Reddy</p>
+  <p><b>Gmail:</b> supriyareddii10@gmail.com</p>
+  <p><b>Contact:</b> +91 XXXXXXXXXX <!-- Phone number is not on the LinkedIn profile; add yours --></p>
+  <p><b>LinkedIn:</b> www.linkedin.com/in/supriya-reddydatascience</p>
+</div>
+<hr>
+
+<h2>Career Objective:</h2>
+<p class="text">To secure an internship or entry-level role in Data Science, Machine Learning, and AI, where I can apply my skills in Python, data analysis, and NLP to real problems. Currently pursuing MCA (Data Science) at Alliance University, I am eager to keep learning and contribute to building reliable, practical solutions.</p>
+<hr>
+
+<h2>Skills:</h2>
+<ul>
+  <li>Programming Languages: Python, SQL</li>
+  <li>Data Analysis: Pandas, NumPy, Power BI</li>
+  <li>AI &amp; Machine Learning: Machine Learning, NLP, Generative AI</li>
+  <li>Tools &amp; Frameworks: Streamlit</li>
+</ul>
+<hr>
+
+<h2>Qualifications:</h2>
+<ul>
+  <li>MCA (Data Science) - Alliance University (Nov 2026 - Jun 2028)</li>
+  <li>BCA - Sharnbasva University, Kalaburagi (Oct 2023 - Jun 2026)<br>CGPA: X.X <!-- add your CGPA --></li>
+</ul>
+<hr>
+
+<h2>Projects / Internships:</h2>
+<ul>
+  <li><b>Data Science Intern - Persevex, Bengaluru (10 Feb - 20 Apr 2026)</b><br>
+    Worked with Python, Pandas, and NumPy for data cleaning and analysis; built and evaluated machine learning models; applied data science concepts to hands-on projects.</li>
+  <li><b>NLP Question Generation for Optimized Student Learning</b><br>
+    An NLP system that generates questions from study material to help students revise.</li>
+  <li><b>Customer Churn Prediction for Subscription Businesses</b><br>
+    A machine learning model that predicts which subscribers are likely to cancel.</li>
+  <li><b>Research: Hallucination Detection &amp; Self-Correction in Enterprise RAG Systems</b><br>
+    Exploring how to make LLM-based enterprise assistants more reliable and trustworthy.</li>
+</ul>
+<hr>
+
+<h2>Certificates:</h2>
+<ul>
+  <li>Data Science Course Completion</li>
+</ul>
+<hr>
+
+<div class="footer">
+  <span>Date: 26/11/2026</span>
+  <span>Signature</span>
+</div>
+
+</body>
+</html>

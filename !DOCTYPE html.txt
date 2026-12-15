@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume</title>
+
+    <style>
+        body {
+            background-color: #eaf4ff;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        .resume {
+            width: 650px;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border: 2px solid #8bb8dc;
+            border-radius: 10px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1f4e79;
+            letter-spacing: 2px;
+        }
+
+        h3 {
+            color: #1f4e79;
+        }
+
+        .line {
+            border-bottom: 1px solid #8bb8dc;
+            margin: 15px 0;
+        }
+
+        .details {
+            line-height: 2;
+        }
+
+        .section {
+            margin-top: 20px;
+        }
+
+        .space {
+            height: 50px;
+        }
+
+        .bottom {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="resume">
+
+    <h1>RESUME</h1>
+    <div class="line"></div>
+
+    <div class="details">
+        <p>Name: __________________________</p>
+        <p>Gmail: _________________________</p>
+        <p>Contact: _______________________</p>
+    </div>
+
+    <div class="section">
+        <h3>Career Objective</h3>
+        <div class="space"></div>
+        <div class="line"></div>
+    </div>
+
+    <div class="section">
+        <h3>Skills</h3>
+        <div class="space"></div>
+        <div class="line"></div>
+    </div>
+
+    <div class="section">
+        <h3>Qualifications</h3>
+        <div class="space"></div>
+        <div class="line"></div>
+    </div>
+
+    <div class="section">
+        <h3>Projects / Internships</h3>
+        <div class="space"></div>
+        <div class="line"></div>
+    </div>
+
+    <div class="section">
+        <h3>Certificates</h3>
+        <div class="space"></div>
+        <div class="line"></div>
+    </div>
+
+    <div class="section">
+        <h3>Hobbies</h3>
+        <div class="space"></div>
+        <div class="line"></div>
+    </div>
+
+    <div class="bottom">
+        <p>Date: ______________</p>
+        <p>Signature: ______________</p>
+    </div>
+
+</div>
+
+</body>
+</html>
